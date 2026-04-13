@@ -1,0 +1,14 @@
+Algoritmo,Lenguaje,Tamaño,Tiempo
+Merge Sort,Java,10,000,0.0063696
+Heap Sort,Java,10,000,0.0064877
+Radix Sort,Java,10,000,0.0580109
+Dual-Pivot QuickSort,Java,10,000,0.0943517
+Shaker Sort,Java,10,000,0.2243364
+Merge Sort,Java,100,000,0.029582
+Heap Sort,Java,100,000,0.0268335
+Radix Sort,Java,100,000,0.0640495
+Dual-Pivot QuickSort,Java,100,000,0.018325
+Merge Sort,Java,1,000,000,0.8009289
+Heap Sort,Java,1,000,000,0.4824171
+Radix Sort,Java,1,000,000,0.2741494
+Dual-Pivot QuickSort,Java,1,000,000,0.2091877

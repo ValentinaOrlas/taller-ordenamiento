@@ -1,0 +1,13 @@
+Algoritmo,Lenguaje,Tamaño,Tiempo
+Merge Sort,Python,"10,000",0.04334521293640137
+Heap Sort,Python,"10,000",0.07808494567871094
+Radix Sort,Python,"10,000",0.06440305709838867
+Dual-Pivot QuickSort,Python,"10,000",0.03433370590209961
+Merge Sort,Python,"100,000",0.5824730396270752
+Heap Sort,Python,"100,000",1.3609488010406494
+Radix Sort,Python,"100,000",1.9201829433441162
+Dual-Pivot QuickSort,Python,"100,000",1.135167121887207
+Merge Sort,Python,"1,000,000",11.363890886306763
+Heap Sort,Python,"1,000,000",16.334032773971558
+Radix Sort,Python,"1,000,000",19.387547492980957
+Dual-Pivot QuickSort,Python,"1,000,000",6.118734359741211
